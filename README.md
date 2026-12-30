@@ -1,4 +1,6 @@
 # Periapsis
+[![CI](https://github.com/dsribalaji/periapsis/actions/workflows/ci.yml/badge.svg)](https://github.com/dsribalaji/periapsis/actions/workflows/ci.yml)
+
 
 **A true-scale solar system and mission designer that runs in your browser.** Fly from Neptune
 down to a 550 km orbit around Earth without anything changing scale on the way; follow real
